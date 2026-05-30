@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enlition – Increase Your Web Traffic</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="#">
+    <i class="fas fa-copyright"></i> enlition
+  </a>
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">We are</a></li>
+    <li><a href="#" class="active">Services</a></li>
+    <li><a href="#">Projects</a></li>
+    <li><a href="#">Pricing</a></li>
+  </ul>
+  <button class="btn-contact">Contact Us</button>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#">Home</a>
+  <a href="#">We are</a>
+  <a href="#" class="active">Services</a>
+  <a href="#">Projects</a>
+  <a href="#">Pricing</a>
+  <button class="btn-contact-mob">Contact Us</button>
+</div>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Increase Your Web<br>Traffic With <span>Enlition</span></h1>
+    <p>Bild trust to connect your brand to billions of users and grow your revenue through SEO.</p>
+    <button class="btn-primary">Get Started</button>
+  </div>
+  <div class="hero-illustration">
+    <svg viewBox="0 0 380 260" xmlns="http://www.w3.org/2000/svg">
+      <rect x="80" y="20" width="200" height="140" rx="12" fill="#e8f0fe" stroke="#c7d8fc" stroke-width="1.5"/>
+      <rect x="95" y="35" width="170" height="105" rx="8" fill="#fff" stroke="#dde8fd" stroke-width="1"/>
+      <rect x="108" y="48" width="60" height="6" rx="3" fill="#bfcfee"/>
+      <rect x="108" y="60" width="40" height="5" rx="2.5" fill="#dce8fb"/>
+      <polyline points="108,115 128,95 148,105 168,80 188,90 208,68 228,78 248,58" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="228" cy="78" r="5" fill="#2563eb"/>
+      <rect x="108" y="130" width="22" height="28" rx="4" fill="#93c5fd"/>
+      <rect x="136" y="118" width="22" height="40" rx="4" fill="#3b82f6"/>
+      <rect x="164" y="124" width="22" height="34" rx="4" fill="#93c5fd"/>
+      <rect x="192" y="110" width="22" height="48" rx="4" fill="#2563eb"/>
+      <rect x="220" y="120" width="22" height="38" rx="4" fill="#93c5fd"/>
+      <ellipse cx="55" cy="200" rx="50" ry="40" fill="#dce8fb" opacity="0.6"/>
+      <ellipse cx="55" cy="168" rx="7" ry="8" fill="#fca5a5"/>
+      <rect x="46" y="174" width="18" height="22" rx="5" fill="#fca5a5"/>
+      <ellipse cx="55" cy="215" rx="20" ry="4" fill="#c7d8fb" opacity="0.5"/>
+      <polygon points="310,78 332,36 354,78" fill="#fbbf24" opacity="0.6"/>
+      <circle cx="332" cy="108" r="22" fill="#dbeafe" opacity="0.7"/>
+      <line x1="310" y1="108" x2="354" y2="108" stroke="#93c5fd" stroke-width="1.5"/>
+      <line x1="332" y1="86" x2="332" y2="130" stroke="#93c5fd" stroke-width="1.5"/>
+      <ellipse cx="298" cy="192" rx="56" ry="46" fill="#eff6ff" opacity="0.5"/>
+      <ellipse cx="298" cy="156" rx="8" ry="9" fill="#fde68a"/>
+      <rect x="288" y="164" width="20" height="26" rx="5" fill="#fde68a"/>
+      <polyline points="272,196 284,184 295,190 306,177 317,183 328,169" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+      <rect x="338" y="144" width="30" height="24" rx="5" fill="#fff" stroke="#bfcfee" stroke-width="1.5"/>
+      <rect x="344" y="150" width="18" height="3" rx="1.5" fill="#93c5fd"/>
+      <rect x="344" y="157" width="12" height="2.5" rx="1" fill="#c7d8fc"/>
+    </svg>
+  </div>
+</section>
+
+<section class="trusted">
+  <p>Trusted by over <span>20,000</span> Companies</p>
+  <div class="brand-logos">
+    <div class="brand netflix">NETFLIX</div>
+    <div class="brand spotify"><i class="fab fa-spotify"></i> Spotify</div>
+    <div class="brand microsoft">
+      <div class="ms-grid">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      Microsoft
+    </div>
+    <div class="brand amazon">amazon<span>.</span></div>
+    <div class="brand facebook">facebook</div>
+  </div>
+</section>
+
+<section class="services">
+  <div class="services-tag">Services</div>
+  <h2>What We Do</h2>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy dolor sit amet.</p>
+  <div class="service-cards">
+    <div class="service-card">
+      <div class="svc-icon blue"><i class="fas fa-rocket"></i></div>
+      <h4>SEO Consultancy</h4>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy eimod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.</p>
+    </div>
+    <div class="service-card">
+      <div class="svc-icon pink"><i class="fas fa-chart-pie"></i></div>
+      <h4>Competitor Analysis</h4>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy eimod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.</p>
+    </div>
+    <div class="service-card">
+      <div class="svc-icon orange"><i class="fas fa-share-alt"></i></div>
+      <h4>Social Media Marketing</h4>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy eimod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="about-image">
+    <div class="about-deco"></div>
+    <div class="about-deco2"></div>
+    <svg viewBox="0 0 320 280" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#e0e7ff"/>
+          <stop offset="100%" stop-color="#fef9e7"/>
+        </linearGradient>
+      </defs>
+      <rect width="320" height="280" fill="url(#abg)"/>
+      <rect x="16" y="50" width="288" height="180" rx="12" fill="#fff" opacity="0.65"/>
+      <circle cx="78" cy="145" r="34" fill="#fde68a" opacity="0.7"/>
+      <rect x="56" y="120" width="44" height="48" rx="8" fill="#fbbf24" opacity="0.55"/>
+      <circle cx="78" cy="114" r="15" fill="#f9a8d4"/>
+      <rect x="62" y="127" width="32" height="38" rx="7" fill="#fca5a5"/>
+      <circle cx="168" cy="128" r="26" fill="#bfcfee" opacity="0.6"/>
+      <rect x="146" y="110" width="44" height="52" rx="8" fill="#93c5fd" opacity="0.55"/>
+      <circle cx="168" cy="104" r="14" fill="#dbeafe"/>
+      <rect x="152" y="116" width="32" height="44" rx="7" fill="#bfcfee"/>
+      <circle cx="252" cy="148" r="22" fill="#bbf7d0" opacity="0.6"/>
+      <rect x="234" y="128" width="36" height="48" rx="8" fill="#6ee7b7" opacity="0.45"/>
+      <circle cx="252" cy="122" r="12" fill="#a7f3d0"/>
+      <rect x="240" y="132" width="24" height="40" rx="6" fill="#6ee7b7" opacity="0.65"/>
+      <rect x="16" y="208" width="288" height="22" rx="5" fill="#e0e7ff" opacity="0.45"/>
+      <rect x="26" y="213" width="76" height="10" rx="3" fill="#c7d2fe" opacity="0.75"/>
+      <rect x="114" y="213" width="56" height="10" rx="3" fill="#fde68a" opacity="0.75"/>
+      <rect x="182" y="213" width="90" height="10" rx="3" fill="#bbf7d0" opacity="0.75"/>
+    </svg>
+  </div>
+  <div class="about-content">
+    <div class="about-tag">About Us</div>
+    <h2>We are here to help you with</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy nibh euismod tincidunt ut dolore magna aliquyam erat. Al ultrices et iaculis at ante. Sit Amet ullamcorper paten Sit ctia.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, nonummy stenod. At enim et justo at dolores in a ultrices in. Ante ultrices ut justo at Sit ctia.</p>
+    <button class="btn-learn">Learn More</button>
+  </div>
+</section>
+
+<script>
+function toggleMenu() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+</script>
+</body>
+</html>
